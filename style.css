@@ -58,41 +58,37 @@
 .box-1 {
   float: left;
   width: 23%;
-  height: 200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
-  margin-right: 85px;
-  margin-bottom: 70px;
+  margin-right: 25px;
 }
 
 .box-2 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
-  margin-right: 85px;
-  margin-bottom: 70px;
+  margin-right: 25px;
 }
 
 .box-3 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
-  margin-right: 85px;
-  margin-bottom: 70px;
+  margin-right: 25px;
 }
 
 .box-4 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
-  margin-right: 85px;
-  margin-bottom: 70px;
+  margin-right: 25px;
 }
 
 .boxcontain2::after {
@@ -107,55 +103,51 @@
 .box-5 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
-  margin-top: 25px;
-  margin-right: 85px;
-  margin-bottom: 100px;
+  margin-top: 45px;
+  margin-right: 25px;
+  /* margin-left: 8px; */
 }
 
 .box-6 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
-  margin-top: 25px;
-  margin-right: 85px;
-  margin-bottom: 100px;
+  margin-top: 45px;
+  margin-right: 25px;
 }
 
 .box-7 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
-  margin-top: 25px;
-  margin-right: 85px;
-  margin-bottom: 100px;
+  margin-top: 45px;
+  margin-right: 25px;
 }
 
 .box-8 {
   float: left;
   width: 23%;
-  height: 1200px;
+  height: 300px;
   background-color: rgb(190, 190, 190);
-  margin-top: 25px;
-  margin-right: 85px;
-  margin-bottom: 100px;
+  margin-top: 45px;
+  margin-right: 25px;
 }
 
 .article2 {
-  margin-left: 15rem;
   width: 95%;
+  margin-left: 3rem;
 }
 
 .rectangle3 {
   width: 75%;
-  height: 250px;
+  height: 60px;
   background-color: rgb(190, 190, 190);
   margin: auto;
-  margin-bottom: 60px;
   margin-top: 60px;
   float: inline-end;
-  margin-right: 40rem;
+  margin-right: 10.75rem;
 }
