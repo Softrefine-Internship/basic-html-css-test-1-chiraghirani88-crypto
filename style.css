@@ -6,7 +6,7 @@
 
 .main-header {
   width: 100%;
-  height: 45px;
+  height: 60px;
   background-color: rgb(190, 190, 190);
   margin-bottom: 45px;
 }
@@ -41,11 +41,12 @@
 }
 
 .rectangle2 {
-  width: 45%;
+  width: 60%;
   height: 60px;
   background-color: rgb(190, 190, 190);
   margin: auto;
-  margin-top: 45px
+  margin-top: 45px;
+  margin-right: 17rem;
 }
 
 .boxcontain1::after {
@@ -57,17 +58,18 @@
 
 .box-1 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
+  /* margin-left: 60px; */
 }
 
 .box-2 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
@@ -75,8 +77,8 @@
 
 .box-3 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
@@ -84,8 +86,8 @@
 
 .box-4 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
@@ -102,18 +104,17 @@
 
 .box-5 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
-  /* margin-left: 8px; */
 }
 
 .box-6 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
@@ -121,8 +122,8 @@
 
 .box-7 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
@@ -130,16 +131,22 @@
 
 .box-8 {
   float: left;
-  width: 23%;
-  height: 300px;
+  width: 22.5%;
+  height: 250px;
   background-color: rgb(190, 190, 190);
   margin-top: 45px;
   margin-right: 25px;
 }
 
 .article2 {
-  width: 95%;
-  margin-left: 3rem;
+  margin-left: 80px;
+  margin-bottom: 50px;
+  width: 92%
+}
+
+.article1 {
+  margin-left: 80px;
+  width: 92%
 }
 
 .rectangle3 {
@@ -149,5 +156,159 @@
   margin: auto;
   margin-top: 60px;
   float: inline-end;
-  margin-right: 10.75rem;
+  margin-right: 11.5rem;
+}
+
+.large {
+  width: 100%;
+  height: 800px;
+  background-color: rgb(190, 190, 190);
+  margin-top: 60px;
+  display: inline-block;
+}
+
+.boxinside1 {
+  width: 29%;
+  height: 630px;
+  background-color: white;
+  float: left;
+  margin-top: 60px;
+  margin-left: 36px;
+}
+
+.boxinside2 {
+  width: 29%;
+  height: 630px;
+  background-color: white;
+  float: left;
+  margin-top: 60px;
+  margin-left: 36px;
+}
+
+.boxinside3 {
+  width: 29%;
+  height: 630px;
+  background-color: white;
+  float: left;
+  margin-top: 60px;
+  margin-left: 36px;
+}
+
+.subhead1,
+.subhead2,
+.subhead3 {
+  width: 80%;
+  height: 60px;
+  background-color: rgb(190, 190, 190);
+  margin-left: 35px;
+  margin-top: 36px;
+}
+
+.adjust {
+  margin-left: 25px;
+  margin-top: 36px;
+}
+
+.subbox1 {
+  width: 80%;
+  height: 225px;
+  background-color: rgb(190, 190, 190);
+  margin-top: 30px;
+  margin-left: 35px;
+}
+
+.subbox2 {
+  width: 80%;
+  height: 225px;
+  background-color: rgb(190, 190, 190);
+  margin-top: 30px;
+  margin-left: 35px;
+}
+
+/* .large {
+  content: "";
+  display: block;
+  clear: both;
+} */
+
+.under-head1 {
+  width: 30%;
+  margin-top: 45px;
+  margin-left: 490px;
+  background-color: rgb(190, 190, 190);
+  height: 81px;
+}
+
+.under-head2,
+.under-head3,
+.under-head4 {
+  width: 50%;
+  margin-top: 30px;
+  margin-left: 350px;
+  background-color: rgb(190, 190, 190);
+  height: 80px;
+}
+
+.under-head5 {
+  width: 50%;
+  margin-top: 30px;
+  margin-left: 350px;
+  background-color: rgb(190, 190, 190);
+  height: 400px;
+}
+
+.under-boxes::after {
+  content: "";
+  clear: both;
+  display: block;
+}
+
+.under-box1 {
+  float: left;
+  width: 24%;
+  height: 60px;
+  background-color: rgb(190, 190, 190);
+  margin-top: 30px;
+  margin-left: 350px;
+  margin-bottom: 40px;
+}
+
+.under-box2 {
+  float: right;
+  width: 24%;
+  height: 60px;
+  background-color: rgb(190, 190, 190);
+  margin-top: 30px;
+  margin-right: 325px;
+  margin-bottom: 40px;
+}
+
+.end-box {
+  width: 100%;
+  margin-top: 45px;
+  height: 300px;
+  background-color: rgb(190, 190, 190);
+}
+
+.end-box {
+  display: inline-block;
+  justify-items: space-between;
+}
+
+.foot1 {
+  width: 47%;
+  height: 250px;
+  float: left;
+  background-color: white;
+  margin-top: 27px;
+  margin-left: 27px;
+}
+
+.foot2 {
+  width: 47%;
+  height: 250px;
+  float: right;
+  background-color: white;
+  margin-top: 27px;
+  margin-right: 27px;
 }
